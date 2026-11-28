@@ -137,6 +137,7 @@ Detalhes que já deram problema:
    (âncora `#download`): botão **"Baixar o Swan Race 1.0.1 para Windows"**, link direto para o zip do
    lançamento (`github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v<versão>/SwanRace-<versão>-windows.zip`;
    atualize versão, texto e teste a cada lançamento), com o passo a passo do SmartScreen.
+   Abaixo, o link para o `CHANGELOG.md` do repositório do jogo (em inglês).
    Google Play, App Store e Steam como botões tracejados "trabalhando nisso", **sem logo oficial e sem link**
    até o jogo estar publicado (as regras de marca da Apple e do Google pedem um link que funcione;
    aí entram os selos oficiais). Link do código: github.com/schlupfwerk/schlupfwerk_swanrace.
