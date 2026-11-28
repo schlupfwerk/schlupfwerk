@@ -128,18 +128,18 @@ Detalhes que já deram problema:
      logos fora das licenças (links para LICENSE, ASSETS_LICENSE.md e TRADEMARKS.md do jogo)
    - jogos leves, que rodam bem em celulares comuns
 3. **Jogos**: por enquanto, o **Swan Race** (nome oficial; sem "nome provisório"). Mostra o status com a **versão atual**
-   (hoje "🐣 Versão 1.0.0: já dá para jogar no Windows. Ainda estamos testando as primeiras versões;
+   (hoje "🐣 Versão 1.0.1: já dá para jogar no Windows. Ainda estamos testando as primeiras versões;
    Android em testes"; atualize a cada versão nova do jogo), o resumo,
    o destaque **"Totalmente grátis"** (sem anúncios, sem compras, nada para desbloquear pagando), a
    seção **Adversários com IA** (até 11 bots com habilidade sorteada pela dificuldade, mesmas regras e
    física do jogador), **Monte o seu cisne** (personalização), a lista do que já tem no jogo, três
    **capturas** (`wwwroot/img/swanrace/*.webp`, 1280×720, geradas no próprio jogo) e **Onde baixar**
-   (âncora `#download`): botão **"Baixar o Swan Race 1.0.0 para Windows"**, link direto para o zip do
+   (âncora `#download`): botão **"Baixar o Swan Race 1.0.1 para Windows"**, link direto para o zip do
    lançamento (`github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v<versão>/SwanRace-<versão>-windows.zip`;
    atualize versão, texto e teste a cada lançamento), com o passo a passo do SmartScreen, e
    a nota de **assinatura de código** exigida pela SignPath Foundation ("Free code signing provided by
    SignPath.io, certificate by SignPath Foundation"; não remova enquanto usarmos a SignPath).
-   Google Play, App Store e Steam como botões tracejados "em breve", **sem logo oficial e sem link**
+   Google Play, App Store e Steam como botões tracejados "trabalhando nisso", **sem logo oficial e sem link**
    até o jogo estar publicado (as regras de marca da Apple e do Google pedem um link que funcione;
    aí entram os selos oficiais). Link do código: github.com/schlupfwerk/schlupfwerk_swanrace.
    Desde a 1.0.0 o jogo tem doze pistas (Ilha Deserta, Alpes Suíços, Orla do Rio, Circuito Sideral,
