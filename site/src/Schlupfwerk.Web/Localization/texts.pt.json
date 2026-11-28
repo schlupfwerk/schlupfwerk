@@ -88,7 +88,7 @@
   "games.intro": "Por enquanto, um jogo está sendo chocado.",
 
   "game.status.label": "Status",
-  "game.status.egg": "🐣 Versão 1.0.1: já dá para jogar no Windows. Ainda estamos testando as primeiras versões; Android em testes",
+  "game.status.egg": "🐣 Versão 1.0.2: já dá para jogar no Windows. Ainda estamos testando as primeiras versões; Android em testes",
   "game.swan.summary": "Uma corrida 3D para toda a família com um cisne que não sabe voar nem nadar e corre todo desengonçado, quase um pato, contra outros cisnes em doze pistas pelo mundo: uma ilha deserta, os Alpes Suíços, a orla do Rio, um circuito no espaço, São Paulo na garoa, uma floresta alemã, Tóquio, a Muralha da China, a Cordilheira dos Andes, o Egito, o Coliseu de Roma e Paris.",
   "game.swan.free.title": "Totalmente grátis",
   "game.swan.free.text": "Sem anúncios, sem compras e sem nada para desbloquear pagando. Todo mundo corre com as mesmas chances.",
@@ -113,7 +113,7 @@
   "game.swan.stores.title": "Onde baixar",
   "game.swan.stores.soon": "trabalhando nisso",
   "game.swan.stores.note": "Estamos trabalhando para levar o jogo às lojas.",
-  "game.swan.download.cta": "Baixar o Swan Race 1.0.1 para Windows",
+  "game.swan.download.cta": "Baixar o Swan Race 1.0.2 para Windows",
   "game.swan.download.note": "Grátis e sem instalar: extraia o .zip e abra o SwanRace.exe. Se o Windows mostrar \"O Windows protegeu o computador\", clique em \"Mais informações\" e depois em \"Executar assim mesmo\".",
   "game.swan.changelog": "Novidades de cada versão (em inglês)",
   "game.swan.github": "Acompanhe no GitHub",

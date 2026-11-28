@@ -112,7 +112,7 @@ public sealed class PageRenderingTests : BunitContext
 
         Assert.NotNull(cut.Find("#download"));
         Assert.Contains(cut.FindAll("a.button"),
-            a => a.GetAttribute("href") == "https://github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v1.0.1/SwanRace-1.0.1-windows.zip");
+            a => a.GetAttribute("href") == "https://github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v1.0.2/SwanRace-1.0.2-windows.zip");
         Assert.Equal("https://github.com/schlupfwerk/schlupfwerk_swanrace/blob/main/CHANGELOG.md", cut.Find("#changelog").GetAttribute("href"));
         // Swan Race is the official name now: no "working title" tag.
         Assert.Empty(cut.FindAll(".tag"));
