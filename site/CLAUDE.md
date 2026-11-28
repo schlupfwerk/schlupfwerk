@@ -139,7 +139,7 @@ Detalhes que já deram problema:
    atualize versão, texto e teste a cada lançamento), com o passo a passo do SmartScreen, e
    a nota de **assinatura de código** exigida pela SignPath Foundation ("Free code signing provided by
    SignPath.io, certificate by SignPath Foundation"; não remova enquanto usarmos a SignPath).
-   Google Play, App Store e Steam como botões tracejados "em breve", **sem logo oficial e sem link**
+   Google Play, App Store e Steam como botões tracejados "trabalhando nisso", **sem logo oficial e sem link**
    até o jogo estar publicado (as regras de marca da Apple e do Google pedem um link que funcione;
    aí entram os selos oficiais). Link do código: github.com/schlupfwerk/schlupfwerk_swanrace.
    Desde a 1.0.0 o jogo tem doze pistas (Ilha Deserta, Alpes Suíços, Orla do Rio, Circuito Sideral,
