@@ -115,8 +115,6 @@
   "game.swan.stores.note": "We are working on bringing the game to the stores.",
   "game.swan.download.cta": "Download Swan Race 1.0.1 for Windows",
   "game.swan.download.note": "Free, no installation: unzip it and open SwanRace.exe. If Windows shows \"Windows protected your PC\", click \"More info\" and then \"Run anyway\".",
-  "game.swan.signing.title": "Code signing:",
-  "game.swan.signing.text": "free code signing provided by SignPath.io, certificate by SignPath Foundation. Signing starts once the project is approved; until then the Windows builds are not signed.",
   "game.swan.github": "Follow it on GitHub",
 
   "cafe.seo.title": "Buy us a coffee",

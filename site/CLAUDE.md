@@ -136,9 +136,7 @@ Detalhes que já deram problema:
    **capturas** (`wwwroot/img/swanrace/*.webp`, 1280×720, geradas no próprio jogo) e **Onde baixar**
    (âncora `#download`): botão **"Baixar o Swan Race 1.0.1 para Windows"**, link direto para o zip do
    lançamento (`github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v<versão>/SwanRace-<versão>-windows.zip`;
-   atualize versão, texto e teste a cada lançamento), com o passo a passo do SmartScreen, e
-   a nota de **assinatura de código** exigida pela SignPath Foundation ("Free code signing provided by
-   SignPath.io, certificate by SignPath Foundation"; não remova enquanto usarmos a SignPath).
+   atualize versão, texto e teste a cada lançamento), com o passo a passo do SmartScreen.
    Google Play, App Store e Steam como botões tracejados "trabalhando nisso", **sem logo oficial e sem link**
    até o jogo estar publicado (as regras de marca da Apple e do Google pedem um link que funcione;
    aí entram os selos oficiais). Link do código: github.com/schlupfwerk/schlupfwerk_swanrace.
