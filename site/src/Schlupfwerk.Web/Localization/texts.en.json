@@ -88,7 +88,7 @@
   "games.intro": "For now, one game is hatching.",
 
   "game.status.label": "Status",
-  "game.status.egg": "🐣 Version 1.0.0: playable on Windows. We are still testing the first versions; Android in testing",
+  "game.status.egg": "🐣 Version 1.0.1: playable on Windows. We are still testing the first versions; Android in testing",
   "game.swan.summary": "A 3D racing game for the whole family, starring a swan that can neither fly nor swim and runs all clumsy, almost like a duck, against other swans on twelve tracks around the world: a desert island, the Swiss Alps, the Rio seafront, a circuit in space, São Paulo in the drizzle, a German forest, Tokyo, the Great Wall of China, the Andes, Egypt, the Colosseum of Rome and Paris.",
   "game.swan.free.title": "Completely free",
   "game.swan.free.text": "No ads, no purchases and nothing to unlock by paying. Everyone races with the same chances.",
@@ -113,7 +113,7 @@
   "game.swan.stores.title": "Where to get it",
   "game.swan.stores.soon": "coming soon",
   "game.swan.stores.note": "The game comes to the stores later.",
-  "game.swan.download.cta": "Download Swan Race 1.0.0 for Windows",
+  "game.swan.download.cta": "Download Swan Race 1.0.1 for Windows",
   "game.swan.download.note": "Free, no installation: unzip it and open SwanRace.exe. If Windows shows \"Windows protected your PC\", click \"More info\" and then \"Run anyway\".",
   "game.swan.signing.title": "Code signing:",
   "game.swan.signing.text": "free code signing provided by SignPath.io, certificate by SignPath Foundation. Signing starts once the project is approved; until then the Windows builds are not signed.",
