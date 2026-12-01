@@ -41,8 +41,11 @@
         </figure>
 
         <h3 id="download">@T("game.swan.stores.title")</h3>
-        <p><a class="button" href="https://github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v1.0.2/SwanRace-1.0.2-windows.zip">@T("game.swan.download.cta")</a></p>
+        <p class="free-note">@T("game.swan.news")</p>
+        <p><a class="button" href="@($"{Release}/SwanRace-{Version}-windows.zip")">@T("game.swan.download.cta")</a></p>
         <p>@T("game.swan.download.note")</p>
+        <p><a class="button" href="@($"{Release}/SwanRace-{Version}-linux-x64.tar.gz")">@T("game.swan.download.linux.cta")</a></p>
+        <p>@T("game.swan.download.linux.note")</p>
         <p><a id="changelog" href="https://github.com/schlupfwerk/schlupfwerk_swanrace/blob/main/CHANGELOG.md">@T("game.swan.changelog")</a></p>
         @* Not links yet: the game isn't in any store. The official store badges replace these
            once there is a page to link to (their brand rules ask for a working link). *@
@@ -62,5 +65,8 @@
 </article>
 
 @code {
-    private static readonly string[] Stores = ["Google Play", "App Store", "Steam"];
+    // The current release: update it with each new version of the game (and the tests).
+    private const string Version = "1.1.0";
+    private const string Release = "https://github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v" + Version;
+    private static readonly string[] Stores = ["Google Play", "App Store"];
 }
