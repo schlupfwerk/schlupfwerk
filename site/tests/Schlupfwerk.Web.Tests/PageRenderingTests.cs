@@ -99,8 +99,11 @@ public sealed class PageRenderingTests : BunitContext
         var shots = cut.FindAll(".shot img");
         Assert.Equal(3, shots.Count);
         Assert.All(shots, img => Assert.False(string.IsNullOrWhiteSpace(img.GetAttribute("alt"))));
-        Assert.Equal(["App Store"], cut.FindAll(".store-name").Select(s => s.TextContent));
-        Assert.Equal("https://play.google.com/store/apps/details?id=com.schlupfwerk.swanrace", cut.Find("#google-play").GetAttribute("href"));
+        Assert.Equal(["App Store"], cut.FindAll("#mobile .store-name").Select(s => s.TextContent));
+        Assert.Equal("https://play.google.com/store/apps/details?id=com.schlupfwerk.swanrace", cut.Find("#mobile #google-play").GetAttribute("href"));
+        var badge = cut.Find("#google-play img").GetAttribute("src");
+        Assert.Equal(lang == Lang.Pt ? "img/stores/google-play-pt.png" : "img/stores/google-play-en.png", badge);
+        Assert.True(File.Exists(Path.Combine(SiteFiles.WebRoot, badge!)), badge);
         Assert.Contains(cut.FindAll("a"), a => a.GetAttribute("href") == "https://github.com/schlupfwerk/schlupfwerk_swanrace");
     }
 
@@ -112,10 +115,11 @@ public sealed class PageRenderingTests : BunitContext
         var cut = Render<Games>(p => p.AddCascadingValue(lang));
 
         Assert.NotNull(cut.Find("#download"));
-        Assert.Contains(cut.FindAll("a.button"),
-            a => a.GetAttribute("href") == "https://github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v1.1.0/SwanRace-1.1.0-windows.zip");
-        Assert.Contains(cut.FindAll("a.button"),
-            a => a.GetAttribute("href") == "https://github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v1.1.0/SwanRace-1.1.0-linux-x64.tar.gz");
+        Assert.Contains("1.1.0", cut.Find("#desktop h4").TextContent, StringComparison.Ordinal);
+        Assert.Equal(
+            ["https://github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v1.1.0/SwanRace-1.1.0-windows.zip",
+             "https://github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v1.1.0/SwanRace-1.1.0-linux-x64.tar.gz"],
+            cut.FindAll("#desktop a.platform-button").Select(a => a.GetAttribute("href")));
         Assert.Equal("https://github.com/schlupfwerk/schlupfwerk_swanrace/blob/main/CHANGELOG.md", cut.Find("#changelog").GetAttribute("href"));
         // Swan Race is the official name now: no "working title" tag.
         Assert.Empty(cut.FindAll(".tag"));

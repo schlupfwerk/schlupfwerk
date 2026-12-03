@@ -136,17 +136,22 @@ Detalhes que já deram problema:
    física do jogador), **Monte o seu cisne** (personalização), a lista do que já tem no jogo, três
    **capturas** (`wwwroot/img/swanrace/*.webp`, 1280×720, geradas no próprio jogo) e **Onde baixar**
    (âncora `#download`): o aviso (`game.swan.news`, hoje "Chegamos à Google Play! Baixe grátis no seu
-   Android."), o botão **Google Play** (`play.google.com/store/apps/details?id=com.schlupfwerk.swanrace`,
-   aprovado na loja em 2026-12-03; sem versão) e dois botões com link direto
-   para os pacotes do lançamento: **Windows**
-   (`github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v<versão>/SwanRace-<versão>-windows.zip`,
-   com o passo a passo do SmartScreen) e **Linux** (`SwanRace-<versão>-linux-x64.tar.gz`, com o
-   `chmod +x` e o Steam Deck). A versão fica numa constante em `SwanRaceCard.razor`; atualize versão,
-   textos e teste a cada lançamento. **Sem Steam** (ADR 0033 do jogo: é grátis e a taxa seria só custo).
-   Abaixo, o link para o `CHANGELOG.md` do repositório do jogo (em inglês).
-   App Store como botão tracejado "trabalhando nisso", **sem logo oficial e sem link** até o jogo
-   estar publicado lá (as regras de marca da Apple pedem um link que funcione; aí entra o selo
-   oficial). A Google Play, por enquanto, é um botão de texto; o selo oficial pode entrar depois. Link do código: github.com/schlupfwerk/schlupfwerk_swanrace.
+   Android.") e duas caixas, com os botões centralizados:
+   - **Versão desktop <versão>** (`#desktop`): botões **Windows** e **Linux** do mesmo tamanho, com
+     link direto para os pacotes do lançamento
+     (`github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v<versão>/SwanRace-<versão>-windows.zip`
+     e `SwanRace-<versão>-linux-x64.tar.gz`) e, embaixo, o passo a passo do SmartScreen e o
+     `chmod +x`/Steam Deck. A versão fica numa constante em `SwanRaceCard.razor`; atualize versão,
+     textos e teste a cada lançamento. **Sem Steam** (ADR 0033 do jogo: é grátis e a taxa seria só custo).
+   - **Versão mobile** (`#mobile`), sem versão: o **selo oficial da Google Play**
+     (`wwwroot/img/stores/google-play-pt.png` e `-en.png`, os PNGs da página de selos da Google, só sem
+     a margem transparente; nunca redesenhe nem recolora), com link para
+     `play.google.com/store/apps/details?id=com.schlupfwerk.swanrace` (aprovado em 2026-12-03), e a
+     **App Store** como botão tracejado "trabalhando nisso" do mesmo tamanho (188×56), **sem logo
+     oficial e sem link** até o jogo estar publicado lá (as regras de marca da Apple pedem um link que
+     funcione; aí entra o selo oficial). Embaixo, a nota do iOS e a frase de marca registrada que a
+     Google pede junto do selo (`game.swan.play.legal`).
+   Abaixo das caixas, o link para o `CHANGELOG.md` do repositório do jogo (em inglês). Link do código: github.com/schlupfwerk/schlupfwerk_swanrace.
    Desde a 1.0.0 o jogo tem doze pistas (Ilha Deserta, Alpes Suíços, Orla do Rio, Circuito Sideral,
    São Paulo, Floresta Alemã, Tóquio, Muralha da China, Cordilheira dos Andes, Egito, Coliseu de Roma
    e Paris), cada uma com a sua

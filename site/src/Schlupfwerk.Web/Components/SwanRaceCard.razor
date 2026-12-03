@@ -42,24 +42,37 @@
 
         <h3 id="download">@T("game.swan.stores.title")</h3>
         <p class="free-note">@T("game.swan.news")</p>
-        <p><a id="google-play" class="button" href="@GooglePlay">@T("game.swan.play.cta")</a></p>
-        <p><a class="button" href="@($"{Release}/SwanRace-{Version}-windows.zip")">@T("game.swan.download.cta")</a></p>
-        <p>@T("game.swan.download.note")</p>
-        <p><a class="button" href="@($"{Release}/SwanRace-{Version}-linux-x64.tar.gz")">@T("game.swan.download.linux.cta")</a></p>
-        <p>@T("game.swan.download.linux.note")</p>
+        <div class="platforms">
+            <section id="desktop" class="platform">
+                <h4>@T("game.swan.desktop.title").Replace("{version}", Version, StringComparison.Ordinal)</h4>
+                <div class="platform-buttons">
+                    <a class="button platform-button" href="@($"{Release}/SwanRace-{Version}-windows.zip")">@T("game.swan.download.cta")</a>
+                    <a class="button platform-button" href="@($"{Release}/SwanRace-{Version}-linux-x64.tar.gz")">@T("game.swan.download.linux.cta")</a>
+                </div>
+                <p class="platform-note"><strong>Windows:</strong> @T("game.swan.download.note")</p>
+                <p class="platform-note"><strong>Linux:</strong> @T("game.swan.download.linux.note")</p>
+            </section>
+
+            <section id="mobile" class="platform">
+                <h4>@T("game.swan.mobile.title")</h4>
+                <div class="platform-buttons">
+                    @* The official Google Play badge, unchanged except for its transparent margin. *@
+                    <a id="google-play" class="store-badge" href="@GooglePlay">
+                        <img src="@($"img/stores/google-play-{(Lang == Lang.Pt ? "pt" : "en")}.png")"
+                             alt="@T("game.swan.play.cta")" width="188" height="56" />
+                    </a>
+                    @* Not a link yet: the game isn't on the App Store. The official badge replaces this
+                       once there is a page to link to (Apple's brand rules ask for a working link). *@
+                    <span class="store">
+                        <span class="store-name">App Store</span>
+                        <span class="store-soon">@T("game.swan.stores.soon")</span>
+                    </span>
+                </div>
+                <p class="platform-note">@T("game.swan.stores.note")</p>
+                <p class="platform-legal">@T("game.swan.play.legal")</p>
+            </section>
+        </div>
         <p><a id="changelog" href="https://github.com/schlupfwerk/schlupfwerk_swanrace/blob/main/CHANGELOG.md">@T("game.swan.changelog")</a></p>
-        @* Not a link yet: the game isn't on the App Store. The official badge replaces this
-           once there is a page to link to (Apple's brand rules ask for a working link). *@
-        <ul class="stores">
-            @foreach (var store in Stores)
-            {
-                <li class="store">
-                    <span class="store-name">@store</span>
-                    <span class="store-soon">@T("game.swan.stores.soon")</span>
-                </li>
-            }
-        </ul>
-        <p class="muted">@T("game.swan.stores.note")</p>
 
         <a class="button button-ghost" href="https://github.com/schlupfwerk/schlupfwerk_swanrace">@T("game.swan.github")</a>
     </div>
@@ -69,6 +82,4 @@
     // The current release: update it with each new version of the game (and the tests).
     private const string Version = "1.1.0";
     private const string Release = "https://github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v" + Version;
-    private const string GooglePlay = "https://play.google.com/store/apps/details?id=com.schlupfwerk.swanrace";
-    private static readonly string[] Stores = ["App Store"];
-}
+    private const string GooglePlay = "https://play.google.com/store/apps/details?id=com.schlupfwerk.swanrace";}

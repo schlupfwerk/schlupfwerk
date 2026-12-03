@@ -505,27 +505,79 @@ main:focus {
   color: var(--muted);
 }
 
-.stores {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin: 0 0 0.5rem;
-  padding: 0;
-  list-style: none;
+/* Where to get it: a Desktop box and a Mobile box, each with its buttons centered. */
+.platforms {
+  display: grid;
+  gap: 1rem;
+  margin: 1rem 0;
 }
 
-/* Placeholder store buttons until the game is in that store: dashed, not clickable. */
+.platform {
+  padding: 1.25rem 1rem;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--shell);
+  text-align: center;
+}
+
+.platform h4 {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+}
+
+.platform-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+/* Windows and Linux: the same size. */
+.platform-button {
+  width: 11rem;
+  min-height: 56px;
+}
+
+.platform-note {
+  margin: 0.5rem 0 0;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.platform-legal {
+  margin: 0.75rem 0 0;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+/* The official Google Play badge: shown as Google ships it, never recolored. */
+.store-badge {
+  display: inline-block;
+  line-height: 0;
+}
+
+.store-badge img {
+  width: 188px;
+  height: 56px;
+}
+
+/* Placeholder store button until the game is in that store: dashed, not clickable,
+   the same size as the Google Play badge. */
 .store {
   display: inline-flex;
   flex-direction: column;
   justify-content: center;
-  min-width: 9.5rem;
-  min-height: 52px;
-  padding: 0.35rem 1rem;
+  box-sizing: border-box;
+  width: 188px;
+  height: 56px;
+  padding: 0 0.75rem;
   border: 2px dashed var(--muted);
-  border-radius: var(--radius);
+  border-radius: 8px;
   background: var(--paper);
   color: var(--navy);
+  line-height: 1.2;
 }
 
 .store-name {
