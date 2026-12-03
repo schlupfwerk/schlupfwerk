@@ -42,17 +42,8 @@
 
         <h3 id="download">@T("game.swan.stores.title")</h3>
         <p class="free-note">@T("game.swan.news")</p>
+        @* Mobile first: it follows the Google Play news right above it. *@
         <div class="platforms">
-            <section id="desktop" class="platform">
-                <h4>@T("game.swan.desktop.title").Replace("{version}", Version, StringComparison.Ordinal)</h4>
-                <div class="platform-buttons">
-                    <a class="button platform-button" href="@($"{Release}/SwanRace-{Version}-windows.zip")">@T("game.swan.download.cta")</a>
-                    <a class="button platform-button" href="@($"{Release}/SwanRace-{Version}-linux-x64.tar.gz")">@T("game.swan.download.linux.cta")</a>
-                </div>
-                <p class="platform-note"><strong>Windows:</strong> @T("game.swan.download.note")</p>
-                <p class="platform-note"><strong>Linux:</strong> @T("game.swan.download.linux.note")</p>
-            </section>
-
             <section id="mobile" class="platform">
                 <h4>@T("game.swan.mobile.title")</h4>
                 <div class="platform-buttons">
@@ -70,6 +61,16 @@
                 </div>
                 <p class="platform-note">@T("game.swan.stores.note")</p>
                 <p class="platform-legal">@T("game.swan.play.legal")</p>
+            </section>
+
+            <section id="desktop" class="platform">
+                <h4>@T("game.swan.desktop.title").Replace("{version}", Version, StringComparison.Ordinal)</h4>
+                <div class="platform-buttons">
+                    <a class="button platform-button" href="@($"{Release}/SwanRace-{Version}-windows.zip")">@T("game.swan.download.cta")</a>
+                    <a class="button platform-button" href="@($"{Release}/SwanRace-{Version}-linux-x64.tar.gz")">@T("game.swan.download.linux.cta")</a>
+                </div>
+                <p class="platform-note"><strong>Windows:</strong> @T("game.swan.download.note")</p>
+                <p class="platform-note"><strong>Linux:</strong> @T("game.swan.download.linux.note")</p>
             </section>
         </div>
         <p><a id="changelog" href="https://github.com/schlupfwerk/schlupfwerk_swanrace/blob/main/CHANGELOG.md">@T("game.swan.changelog")</a></p>
