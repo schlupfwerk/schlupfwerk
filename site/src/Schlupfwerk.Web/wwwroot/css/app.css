@@ -514,7 +514,7 @@ main:focus {
   list-style: none;
 }
 
-/* Placeholder store buttons until the game is published: dashed, not clickable. */
+/* Placeholder store buttons until the game is in that store: dashed, not clickable. */
 .store {
   display: inline-flex;
   flex-direction: column;

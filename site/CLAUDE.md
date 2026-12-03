@@ -128,23 +128,25 @@ Detalhes que já deram problema:
      logos fora das licenças (links para LICENSE, ASSETS_LICENSE.md e TRADEMARKS.md do jogo)
    - jogos leves, que rodam bem em celulares comuns
 3. **Jogos**: por enquanto, o **Swan Race** (nome oficial; sem "nome provisório"). Mostra o status com a **versão atual**
-   (hoje "🐣 Versão 1.1.0: já dá para jogar no Windows e no Linux. Ainda estamos testando as primeiras
-   versões; Android e iOS aguardando as lojas"; atualize a cada versão nova do jogo), o resumo,
+   (hoje "🐣 Já dá para jogar no Android (Google Play), no Windows e no Linux. Ainda estamos testando as
+   primeiras versões; iOS aguardando a App Store"; **sem citar a versão**, porque a do Android muda
+   sem aviso), o resumo,
    o destaque **"Totalmente grátis"** (sem anúncios, sem compras, nada para desbloquear pagando), a
    seção **Adversários com IA** (até 11 bots com habilidade sorteada pela dificuldade, mesmas regras e
    física do jogador), **Monte o seu cisne** (personalização), a lista do que já tem no jogo, três
    **capturas** (`wwwroot/img/swanrace/*.webp`, 1280×720, geradas no próprio jogo) e **Onde baixar**
-   (âncora `#download`): o aviso da versão nova (`game.swan.news`, hoje "Versão 1.1.0 lançada, com
-   várias melhorias, enquanto as lojas não liberam o nosso cadastro!") e dois botões com link direto
+   (âncora `#download`): o aviso (`game.swan.news`, hoje "Chegamos à Google Play! Baixe grátis no seu
+   Android."), o botão **Google Play** (`play.google.com/store/apps/details?id=com.schlupfwerk.swanrace`,
+   aprovado na loja em 2026-12-03; sem versão) e dois botões com link direto
    para os pacotes do lançamento: **Windows**
    (`github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v<versão>/SwanRace-<versão>-windows.zip`,
    com o passo a passo do SmartScreen) e **Linux** (`SwanRace-<versão>-linux-x64.tar.gz`, com o
    `chmod +x` e o Steam Deck). A versão fica numa constante em `SwanRaceCard.razor`; atualize versão,
    textos e teste a cada lançamento. **Sem Steam** (ADR 0033 do jogo: é grátis e a taxa seria só custo).
    Abaixo, o link para o `CHANGELOG.md` do repositório do jogo (em inglês).
-   Google Play e App Store como botões tracejados "trabalhando nisso", **sem logo oficial e sem link**
-   até o jogo estar publicado (as regras de marca da Apple e do Google pedem um link que funcione;
-   aí entram os selos oficiais). Link do código: github.com/schlupfwerk/schlupfwerk_swanrace.
+   App Store como botão tracejado "trabalhando nisso", **sem logo oficial e sem link** até o jogo
+   estar publicado lá (as regras de marca da Apple pedem um link que funcione; aí entra o selo
+   oficial). A Google Play, por enquanto, é um botão de texto; o selo oficial pode entrar depois. Link do código: github.com/schlupfwerk/schlupfwerk_swanrace.
    Desde a 1.0.0 o jogo tem doze pistas (Ilha Deserta, Alpes Suíços, Orla do Rio, Circuito Sideral,
    São Paulo, Floresta Alemã, Tóquio, Muralha da China, Cordilheira dos Andes, Egito, Coliseu de Roma
    e Paris), cada uma com a sua

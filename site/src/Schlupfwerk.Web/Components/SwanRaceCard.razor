@@ -42,13 +42,14 @@
 
         <h3 id="download">@T("game.swan.stores.title")</h3>
         <p class="free-note">@T("game.swan.news")</p>
+        <p><a id="google-play" class="button" href="@GooglePlay">@T("game.swan.play.cta")</a></p>
         <p><a class="button" href="@($"{Release}/SwanRace-{Version}-windows.zip")">@T("game.swan.download.cta")</a></p>
         <p>@T("game.swan.download.note")</p>
         <p><a class="button" href="@($"{Release}/SwanRace-{Version}-linux-x64.tar.gz")">@T("game.swan.download.linux.cta")</a></p>
         <p>@T("game.swan.download.linux.note")</p>
         <p><a id="changelog" href="https://github.com/schlupfwerk/schlupfwerk_swanrace/blob/main/CHANGELOG.md">@T("game.swan.changelog")</a></p>
-        @* Not links yet: the game isn't in any store. The official store badges replace these
-           once there is a page to link to (their brand rules ask for a working link). *@
+        @* Not a link yet: the game isn't on the App Store. The official badge replaces this
+           once there is a page to link to (Apple's brand rules ask for a working link). *@
         <ul class="stores">
             @foreach (var store in Stores)
             {
@@ -68,5 +69,6 @@
     // The current release: update it with each new version of the game (and the tests).
     private const string Version = "1.1.0";
     private const string Release = "https://github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v" + Version;
-    private static readonly string[] Stores = ["Google Play", "App Store"];
+    private const string GooglePlay = "https://play.google.com/store/apps/details?id=com.schlupfwerk.swanrace";
+    private static readonly string[] Stores = ["App Store"];
 }
