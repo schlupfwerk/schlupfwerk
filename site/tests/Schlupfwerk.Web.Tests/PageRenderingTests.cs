@@ -99,7 +99,8 @@ public sealed class PageRenderingTests : BunitContext
         var shots = cut.FindAll(".shot img");
         Assert.Equal(3, shots.Count);
         Assert.All(shots, img => Assert.False(string.IsNullOrWhiteSpace(img.GetAttribute("alt"))));
-        Assert.Equal(["Google Play", "App Store"], cut.FindAll(".store-name").Select(s => s.TextContent));
+        Assert.Equal(["App Store"], cut.FindAll(".store-name").Select(s => s.TextContent));
+        Assert.Equal("https://play.google.com/store/apps/details?id=com.schlupfwerk.swanrace", cut.Find("#google-play").GetAttribute("href"));
         Assert.Contains(cut.FindAll("a"), a => a.GetAttribute("href") == "https://github.com/schlupfwerk/schlupfwerk_swanrace");
     }
 
