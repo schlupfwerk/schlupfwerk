@@ -117,10 +117,10 @@ public sealed class PageRenderingTests : BunitContext
         var cut = Render<Games>(p => p.AddCascadingValue(lang));
 
         Assert.NotNull(cut.Find("#download"));
-        Assert.Contains("1.2.0", cut.Find("#desktop h4").TextContent, StringComparison.Ordinal);
+        Assert.Contains("1.2.1", cut.Find("#desktop h4").TextContent, StringComparison.Ordinal);
         Assert.Equal(
-            ["https://github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v1.2.0/SwanRace-1.2.0-windows.zip",
-             "https://github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v1.2.0/SwanRace-1.2.0-linux-x64.tar.gz"],
+            ["https://github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v1.2.1/SwanRace-1.2.1-windows.zip",
+             "https://github.com/schlupfwerk/schlupfwerk_swanrace/releases/download/v1.2.1/SwanRace-1.2.1-linux-x64.tar.gz"],
             cut.FindAll("#desktop a.platform-button").Select(a => a.GetAttribute("href")));
         Assert.Equal("https://github.com/schlupfwerk/schlupfwerk_swanrace/blob/main/CHANGELOG.md", cut.Find("#changelog").GetAttribute("href"));
         // Swan Race is the official name now: no "working title" tag.
