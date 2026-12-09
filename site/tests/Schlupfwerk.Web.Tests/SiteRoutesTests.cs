@@ -64,6 +64,8 @@ public sealed class SiteRoutesTests
     [InlineData("de")]
     [InlineData("pt/about")]
     [InlineData("pt/sobre/extra")]
+    [InlineData("pt/jogos/vesperwing/extra")]
+    [InlineData("pt/jogos/nao-existe")]
     public void TryMatch_RejectsUnknownPaths(string relative) =>
         Assert.False(SiteRoutes.TryMatch(relative, out _, out _));
 

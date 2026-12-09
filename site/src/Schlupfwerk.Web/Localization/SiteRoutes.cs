@@ -6,6 +6,8 @@ public enum SitePage
     Home,
     About,
     Games,
+    SwanRace,
+    Vesperwing,
     Cafe,
     Privacy,
 }
@@ -23,6 +25,9 @@ public static class SiteRoutes
         [SitePage.Home] = ("", ""),
         [SitePage.About] = ("sobre", "about"),
         [SitePage.Games] = ("jogos", "games"),
+        // Each game's own page sits under the games page.
+        [SitePage.SwanRace] = ("jogos/swan-race", "games/swan-race"),
+        [SitePage.Vesperwing] = ("jogos/vesperwing", "games/vesperwing"),
         [SitePage.Cafe] = ("cafe", "cafe"),
         [SitePage.Privacy] = ("privacidade", "privacy"),
     };
@@ -46,18 +51,20 @@ public static class SiteRoutes
         return LangExtensions.TryParse(first, out var lang) ? lang : null;
     }
 
-    /// <summary>Finds the page for a base-relative path such as "pt/sobre" or "en/about?x=1".</summary>
+    /// <summary>
+    /// Finds the page for a base-relative path such as "pt/sobre", "en/about?x=1" or "pt/jogos/vesperwing".
+    /// </summary>
     public static bool TryMatch(string relativePath, out SitePage page, out Lang lang)
     {
         var segments = Segments(relativePath);
         page = SitePage.Home;
         lang = Lang.En;
-        if (segments.Length is < 1 or > 2 || !LangExtensions.TryParse(segments[0], out lang))
+        if (segments.Length is < 1 or > 3 || !LangExtensions.TryParse(segments[0], out lang))
         {
             return false;
         }
 
-        var slug = segments.Length == 2 ? segments[1] : "";
+        var slug = string.Join('/', segments[1..]);
         foreach (var (candidate, (pt, en)) in Slugs)
         {
             if (string.Equals(slug, lang == Lang.Pt ? pt : en, StringComparison.OrdinalIgnoreCase))

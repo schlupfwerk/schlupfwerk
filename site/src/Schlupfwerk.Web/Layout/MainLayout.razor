@@ -35,7 +35,7 @@
             @foreach (var (page, key) in MenuPages)
             {
                 <li>
-                    <a href="@SiteRoutes.PathOf(page, _lang)" aria-current="@(_matched && page == _page ? "page" : null)">@T(key)</a>
+                    <a href="@SiteRoutes.PathOf(page, _lang)" aria-current="@(_matched && page == MenuPageOf(_page) ? "page" : null)">@T(key)</a>
                 </li>
             }
         </ul>
@@ -101,6 +101,10 @@
         _matched = SiteRoutes.TryMatch(relative, out _page, out var lang);
         _lang = _matched ? lang : SiteRoutes.LangOf(relative) ?? Lang.En;
     }
+
+    // A game's own page belongs to the games menu entry.
+    private static SitePage MenuPageOf(SitePage page) =>
+        page is SitePage.SwanRace or SitePage.Vesperwing ? SitePage.Games : page;
 
     private async Task SaveLanguageAsync(Lang lang) =>
         await JS.InvokeVoidAsync("schlupfwerk.saveLang", lang.Code());

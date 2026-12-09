@@ -1,0 +1,55 @@
+@page "/pt/jogos/vesperwing"
+@page "/en/games/vesperwing"
+@inherits LocalizedComponent
+
+<Seo Page="SitePage.Vesperwing" Title="Vesperwing" />
+
+<section class="section">
+    <div class="wrap narrow">
+        <p class="back"><a href="@PathOf(SitePage.Games)">← @T("games.back")</a></p>
+        <article class="card game-card">
+            <img class="game-egg" src="img/egg.svg" alt="" width="40" height="52" />
+            <div class="game-body">
+                <h1>Vesperwing</h1>
+                <p class="status"><span class="visually-hidden">@T("game.status.label"): </span>@T("game.vesper.status")</p>
+                <p>@T("game.vesper.summary")</p>
+
+                <figure class="shot">
+                    <img src="img/vesperwing/vesperwing-title.webp" alt="@T("game.vesper.shot.title.alt")"
+                         width="1280" height="720" decoding="async" />
+                    <figcaption>@T("game.vesper.shot.title.caption")</figcaption>
+                </figure>
+
+                <h2>@T("game.vesper.souls.title")</h2>
+                <p>@T("game.vesper.souls.text")</p>
+
+                <h2>@T("game.vesper.alpha.title")</h2>
+                <ul class="pixel-list">
+                    @foreach (var n in Enumerable.Range(1, 5))
+                    {
+                        <li>@T($"game.vesper.f{n}")</li>
+                    }
+                </ul>
+
+                <h2 id="download">@T("game.vesper.stores.title")</h2>
+                @* Not out anywhere yet: dashed placeholders, no store logos and no links until it is. *@
+                <div class="platform">
+                    <div class="platform-buttons store-row">
+                        @foreach (var store in Stores)
+                        {
+                            <span class="store">
+                                <span class="store-name">@store</span>
+                                <span class="store-soon">@T("game.vesper.stores.soon")</span>
+                            </span>
+                        }
+                    </div>
+                    <p class="platform-note">@T("game.vesper.stores.note")</p>
+                </div>
+            </div>
+        </article>
+    </div>
+</section>
+
+@code {
+    private static readonly string[] Stores = ["Steam", "Android", "iOS"];
+}

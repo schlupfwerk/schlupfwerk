@@ -1,7 +1,6 @@
 {
   "site.tagline": "Independent games, hatched with care. 🥚",
   "site.email": "contact@schlupfwerk.com",
-
   "nav.label": "Pages",
   "nav.skip": "Skip to content",
   "nav.home": "Home",
@@ -13,10 +12,8 @@
   "nav.cafe.short": "Coffee",
   "nav.privacy": "Privacy",
   "lang.label": "Language",
-
   "footer.label": "Footer",
   "footer.privacy": "No ads, no selling data: this site uses no tracking cookies or analytics, and in our games we only use Google Analytics, anonymously, to find errors.",
-
   "home.seo.title": "Independent games, hatched with care",
   "home.hero.subtitle": "Indie games made in Brazil, from family-friendly to action-packed. The first one is already playable: Swan Race, a free 3D racing game.",
   "home.hero.alt": "Swan Race title screen: the swan has just hatched, with the Schlupfwerk logo and the game name in the sky",
@@ -45,7 +42,6 @@
   "home.trust.5": "Made in Brazil",
   "home.cafe.text": "Our games are free of ads. If you enjoy what we make, a coffee helps keep the nest running.",
   "home.cafe.cta": "Buy us a coffee",
-
   "value.family.title": "Games for every age",
   "value.family.text": "Our free games are family friendly: kids can play them and parents can trust them. We also make games for older players, with action, shooting and combat, like metroidvanias and platformers, always with the store's age rating and never with sexual content.",
   "value.noads.title": "No ads, no selling data",
@@ -58,7 +54,6 @@
   "value.open.text": "The code of our free games, like Swan Race, is free software (GPLv3) and open to contributions on GitHub; the art is shared under Creative Commons BY-NC-SA 4.0. Read it, learn from it, improve it. Our paid games are closed source.",
   "value.light.title": "Light",
   "value.light.text": "Small downloads that run well on ordinary phones.",
-
   "about.seo.title": "About us",
   "about.title": "Who we are",
   "about.p1": "Schlupfwerk is an independent game studio from Brazil. No investors, no publisher, no pressure to squeeze players: just games we would love to play.",
@@ -82,11 +77,17 @@
   "about.join.title": "Want to help?",
   "about.join.text": "We are a tiny studio and contributions to our games are very welcome: code, art, 3D models, music, sound, translations, bug reports or just ideas. Read the project's CONTRIBUTING.md, open an issue and send a pull request. Every contributor is credited in the game. 💛",
   "about.join.cta": "Schlupfwerk on GitHub",
-
   "games.seo.title": "Games",
   "games.title": "Our games",
-  "games.intro": "For now, one game is hatching.",
-
+  "games.intro": "Two eggs in the nest: one has hatched and the other is still hatching.",
+  "games.more": "Learn more",
+  "games.back": "All games",
+  "games.swanrace.alt": "Swan Race title screen with the swan that has just hatched",
+  "games.swanrace.status": "🐣 Playable now: Android, Windows and Linux",
+  "games.swanrace.summary": "A free 3D race for the whole family, with a clumsy swan against up to 11 AI swans on twelve tracks around the world.",
+  "games.vesperwing.alt": "Vesperwing title screen: a gargoyle with open wings on top of a tower, before the full moon",
+  "games.vesperwing.status": "🥚 In alpha: still hatching",
+  "games.vesperwing.summary": "A 2D pixel-art action platformer in a gothic medieval world. You are a gargoyle who absorbs the souls of bosses and gains powers that open new paths.",
   "game.status.label": "Status",
   "game.status.egg": "🐣 Playable on Android (Google Play), Windows and Linux. We are still testing the first versions; iOS waiting for the App Store",
   "game.swan.summary": "A 3D racing game for the whole family, starring a swan that can neither fly nor swim and runs all clumsy, almost like a duck, against other swans on twelve tracks around the world: a desert island, the Swiss Alps, the Rio seafront, a circuit in space, São Paulo in the drizzle, a German forest, Tokyo, the Great Wall of China, the Andes, Egypt, the Colosseum of Rome and Paris.",
@@ -124,7 +125,21 @@
   "game.swan.download.linux.note": "Free, no installation: extract the .tar.gz and open SwanRace.x86_64 (if it does not start: chmod +x SwanRace.x86_64). It also runs on the Steam Deck, in desktop mode or added to Steam as a \"non-Steam game\". Needs a graphics card with Vulkan.",
   "game.swan.changelog": "What's new in each version",
   "game.swan.github": "Follow it on GitHub",
-
+  "game.vesper.status": "🥚 In alpha: still hatching. Not on sale or available to download yet.",
+  "game.vesper.summary": "A 2D pixel-art action platformer in a gothic medieval world made to be explored. You are a gargoyle, a stone demon that walks, flies, digs its claws into walls and spits fire, crossing a swamp, caverns and a castle full of secrets.",
+  "game.vesper.shot.title.alt": "Vesperwing title screen: the game's name at the top, a gargoyle with open wings on top of a tower before the full moon, pink clouds and the menu",
+  "game.vesper.shot.title.caption": "The title screen: the gargoyle on its tower, under the full moon.",
+  "game.vesper.souls.title": "Souls that become powers",
+  "game.vesper.souls.text": "Every boss you beat leaves its soul. Absorbing it gives the gargoyle a new shot and a new colour: ice freezes enemies for a moment, stone breaks cracked walls and reveals what was hidden. Switch powers at any time and go back to places that were shut before.",
+  "game.vesper.alpha.title": "What the alpha has",
+  "game.vesper.f1": "A whole first region to explore: swamp, caverns and castle, with a map",
+  "game.vesper.f2": "Three bosses: a three-tailed ice wolf, a stone golem and a stone angel at the end",
+  "game.vesper.f3": "Hearts hidden behind false and cracked walls, and shrines to save at",
+  "game.vesper.f4": "Keyboard, gamepad or touch screen",
+  "game.vesper.f5": "In English, Portuguese and Spanish",
+  "game.vesper.stores.title": "Where to play",
+  "game.vesper.stores.soon": "unavailable",
+  "game.vesper.stores.note": "Not available in any store yet. When it is, the links will show up here.",
   "cafe.seo.title": "Buy us a coffee",
   "cafe.title": "Buy us a coffee ☕",
   "cafe.intro": "Our games are free of ads. If you enjoy what we make and want to help us keep going, you can buy us a coffee. Every cup turns into more games.",
@@ -136,7 +151,6 @@
   "cafe.pix.alt": "Pix QR code to donate to Schlupfwerk",
   "cafe.pix.beneficiary": "Beneficiary: MANUEL ANDREZ BRAVO CANDIA CONSULTORIA EM TI LTDA",
   "cafe.thanks": "Thank you! 💛",
-
   "privacy.seo.title": "Privacy policy",
   "privacy.title": "Privacy policy",
   "privacy.intro": "In short: we don't show ads, we don't sell data and the studio doesn't keep your personal data. In our games we only use Google Analytics, anonymously. Here are the details, in plain language.",
@@ -158,7 +172,6 @@
   "privacy.lgpd.title": "Your rights (LGPD)",
   "privacy.lgpd.text": "We follow Brazil's General Data Protection Law (LGPD). If you have any question about privacy or want to exercise your rights, get in touch.",
   "privacy.contact.title": "Contact",
-
   "notfound.seo.title": "Page not found",
   "notfound.title": "This page hasn't hatched yet",
   "notfound.text": "We couldn't find what you were looking for.",

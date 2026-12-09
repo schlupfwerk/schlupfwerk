@@ -1,0 +1,12 @@
+@page "/pt/jogos/swan-race"
+@page "/en/games/swan-race"
+@inherits LocalizedComponent
+
+<Seo Page="SitePage.SwanRace" Title="Swan Race" />
+
+<section class="section">
+    <div class="wrap narrow">
+        <p class="back"><a href="@PathOf(SitePage.Games)">← @T("games.back")</a></p>
+        <SwanRaceCard />
+    </div>
+</section>

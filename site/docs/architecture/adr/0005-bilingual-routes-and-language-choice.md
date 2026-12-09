@@ -13,7 +13,8 @@ server and promises no tracking ([0007](0007-privacy-no-tracking.md)).
 
 - **Portuguese (pt-BR) and English**, every path starts with the language and the rest is translated:
   `/pt/sobre` ↔ `/en/about`, `/pt/jogos` ↔ `/en/games`, `/pt/privacidade` ↔ `/en/privacy`,
-  `/pt/cafe` ↔ `/en/cafe`. `SiteRoutes` is the single source of these paths; tests check the `@page`
+  `/pt/cafe` ↔ `/en/cafe`; each game's page sits under the games page, `/pt/jogos/vesperwing` ↔
+  `/en/games/vesperwing` (the game's name is never translated). `SiteRoutes` is the single source of these paths; tests check the `@page`
   directives and `sitemap.xml` against it (and the SWA routes, with [0009](0009-real-404-for-unknown-paths.md)).
 - **`/` and the short link `/cafe`** send the visitor to their language. `js/site.js` does it before
   Blazor downloads; `LanguageRedirect.razor` covers navigation inside the app. The order is:
