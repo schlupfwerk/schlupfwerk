@@ -461,6 +461,7 @@ main:focus {
   align-items: flex-start;
 }
 
+.game-card h1,
 .game-card h2,
 .game-card h3 {
   margin-top: 0;
@@ -782,4 +783,63 @@ main:focus {
   color: var(--navy-deep);
   font-size: 1.25rem;
   cursor: pointer;
+}
+
+/* The games page: one preview card per game, side by side when there is room. */
+.game-previews {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.game-preview {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+.game-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-bottom: 2px solid var(--line);
+}
+
+.game-preview-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1.25rem 1.4rem;
+}
+
+.game-preview-body h2 {
+  margin-top: 0;
+}
+
+/* "Learn more" sits at the bottom, level across both cards. */
+.game-preview-body .button {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.back {
+  margin: 0 0 1rem;
+}
+
+/* Section headings inside a game's page keep their space above. */
+.game-body h2:not(:first-child) {
+  margin-top: 1.75rem;
+}
+
+/* Three placeholders in one row: a little narrower than the Google Play badge. */
+.store-row {
+  gap: 0.75rem;
+}
+
+.store-row .store {
+  width: 150px;
 }

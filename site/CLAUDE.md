@@ -59,7 +59,7 @@ site/
     Localization/              Lang, SiteRoutes (caminhos das páginas), Texts + texts.pt.json / texts.en.json
     Layout/                    MainLayout (cabeçalho, seletor PT/EN, rodapé), BareLayout
     Components/                LocalizedComponent (base com T("chave")), Seo, SwanRaceCard
-    Pages/                     Home, About, Games, Cafe, Privacy, NotFound, LanguageRedirect ("/" e "/cafe")
+    Pages/                     Home, About, Games, SwanRace, Vesperwing, Cafe, Privacy, NotFound, LanguageRedirect ("/" e "/cafe")
     wwwroot/                   index.html, css/app.css, js/site.js, staticwebapp.config.json, logos, fonte
   tests/Schlupfwerk.Web.Tests/ xUnit v3 + bUnit
   tools/csp-hashes.cs          coloca os hashes dos scripts inline do index.html na CSP, depois do publish
@@ -99,7 +99,7 @@ Detalhes que já deram problema:
 ## Idiomas
 **Português (pt-BR) e inglês (en)**, com um seletor PT/EN no cabeçalho.
 - Rotas: `/` (detecta o idioma do navegador), `/pt/...` e `/en/...`, com o caminho traduzido
-  (`/pt/sobre` ↔ `/en/about`, `/pt/jogos` ↔ `/en/games`, `/pt/privacidade` ↔ `/en/privacy`;
+  (`/pt/sobre` ↔ `/en/about`, `/pt/jogos` ↔ `/en/games`, `/pt/jogos/vesperwing` ↔ `/en/games/vesperwing`, `/pt/privacidade` ↔ `/en/privacy`;
   o café é `/pt/cafe` e `/en/cafe`, e o link curto `/cafe` leva ao idioma do visitante)
 - Textos em `Localization/texts.pt.json` e `texts.en.json`, nunca fixos nos componentes
 - Guardar a escolha de idioma em `localStorage`, com fallback se não estiver
@@ -108,7 +108,7 @@ Detalhes que já deram problema:
 ## Páginas (primeira versão)
 1. **Início**, em 5 blocos mais o rodapé: **hero** (a frase "Jogos independentes, chocados com carinho.",
    uma linha sobre o Swan Race, a tela de título do jogo e os botões "Jogue o Swan Race (grátis)" →
-   `#download` da página de jogos e "Pague um cafezinho"), **quatro diferenciais** (família, grátis de
+   `#download` da página do Swan Race e "Pague um cafezinho"), **quatro diferenciais** (família, grátis de
    verdade, sem venda de dados, código aberto; falam dos jogos grátis; chaves `home.diff.*`, separadas dos valores do Sobre),
    **Agora no ninho** em duas colunas (imagem da personalização, status, 3 itens, link para o jogo),
    **faixa de confiança** (sem anúncios, jogos grátis sem compras, sem venda de dados, jogos grátis em código aberto, feito no Brasil) e o
@@ -127,7 +127,17 @@ Detalhes que já deram problema:
    - seção **Código aberto e Creative Commons**: código GPLv3, arte e sons CC BY-NC-SA 4.0, nomes e
      logos fora das licenças (links para LICENSE, ASSETS_LICENSE.md e TRADEMARKS.md do jogo)
    - jogos leves, que rodam bem em celulares comuns
-3. **Jogos**: por enquanto, o **Swan Race** (nome oficial; sem "nome provisório"). Mostra o status com a **versão atual**
+3. **Jogos** (`/pt/jogos`): **duas prévias lado a lado** (pedido do dono), Swan Race e Vesperwing, cada uma
+   com a tela de título, o status, um resumo e o botão **"Saiba mais"**, que leva à página do jogo
+   (`/pt/jogos/swan-race` ↔ `/en/games/swan-race`, `/pt/jogos/vesperwing` ↔ `/en/games/vesperwing`;
+   `SitePage.SwanRace`/`Vesperwing`, caminhos com barra em `SiteRoutes`; o menu marca Jogos nelas).
+   - **Vesperwing** (`Pages/Vesperwing.razor`): plataforma e ação 2D gótico, **em fase alpha** (a demo
+     alpha-0.0.1: um mapa, três chefes), com a tela de início do jogo
+     (`wwwroot/img/vesperwing/vesperwing-title.webp`, 640×360 do jogo ampliado 2× sem filtro), as almas
+     que viram poderes, o que já tem na alpha e **Steam, Android e iOS** como botões tracejados
+     "indisponível", sem logo e sem link, até estar nas lojas. Sem preço, sem data e sem GitHub (não
+     invente).
+   - **Swan Race** (`Pages/SwanRace.razor` com o `SwanRaceCard`): o nome oficial (sem "nome provisório"). Mostra o status com a **versão atual**
    (hoje "🐣 Já dá para jogar no Android (Google Play), no Windows e no Linux. Ainda estamos testando as
    primeiras versões; iOS aguardando a App Store"; **sem citar a versão**, porque a do Android muda
    sem aviso), o resumo,

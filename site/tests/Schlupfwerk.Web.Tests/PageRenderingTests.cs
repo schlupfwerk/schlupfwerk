@@ -72,8 +72,8 @@ public sealed class PageRenderingTests : BunitContext
     }
 
     [Theory]
-    [InlineData(Lang.Pt, "/pt/jogos", "/pt/cafe")]
-    [InlineData(Lang.En, "/en/games", "/en/cafe")]
+    [InlineData(Lang.Pt, "/pt/jogos/swan-race", "/pt/cafe")]
+    [InlineData(Lang.En, "/en/games/swan-race", "/en/cafe")]
     public void Home_HasTheGameUpFront_FourDifferences_TheNest_AndTheTrustStrip(Lang lang, string games, string cafe)
     {
         var cut = Render<Home>(p => p.AddCascadingValue(lang));
@@ -92,9 +92,9 @@ public sealed class PageRenderingTests : BunitContext
     [Theory]
     [InlineData(Lang.Pt)]
     [InlineData(Lang.En)]
-    public void Games_ShowsScreenshotsWithAltText_TheStores_AndTheGameRepo(Lang lang)
+    public void SwanRace_ShowsScreenshotsWithAltText_TheStores_AndTheGameRepo(Lang lang)
     {
-        var cut = Render<Games>(p => p.AddCascadingValue(lang));
+        var cut = Render<SwanRace>(p => p.AddCascadingValue(lang));
 
         var shots = cut.FindAll(".shot img");
         Assert.Equal(3, shots.Count);
@@ -110,11 +110,45 @@ public sealed class PageRenderingTests : BunitContext
     }
 
     [Theory]
-    [InlineData(Lang.Pt)]
-    [InlineData(Lang.En)]
-    public void Games_DownloadSection_LinksTheLatestRelease(Lang lang)
+    [InlineData(Lang.Pt, "/pt/jogos/swan-race", "/pt/jogos/vesperwing")]
+    [InlineData(Lang.En, "/en/games/swan-race", "/en/games/vesperwing")]
+    public void Games_PreviewsBothGames_EachWithLearnMore(Lang lang, string swan, string vesper)
     {
         var cut = Render<Games>(p => p.AddCascadingValue(lang));
+
+        var previews = cut.FindAll(".game-preview");
+        Assert.Equal(["swanrace", "vesperwing"], previews.Select(p => p.Id));
+        Assert.Equal([swan, vesper], previews.Select(p => p.QuerySelector("a.button")!.GetAttribute("href")));
+        Assert.All(previews, p =>
+        {
+            var src = p.QuerySelector("img")!.GetAttribute("src")!;
+            Assert.True(File.Exists(Path.Combine(SiteFiles.WebRoot, src)), src);
+            Assert.False(string.IsNullOrWhiteSpace(p.QuerySelector("img")!.GetAttribute("alt")));
+        });
+    }
+
+    [Theory]
+    [InlineData(Lang.Pt)]
+    [InlineData(Lang.En)]
+    public void Vesperwing_IsInAlpha_WithTheTitleScreen_AndNoStoreYet(Lang lang)
+    {
+        var cut = Render<Vesperwing>(p => p.AddCascadingValue(lang));
+
+        var shot = cut.Find(".shot img");
+        Assert.Equal("img/vesperwing/vesperwing-title.webp", shot.GetAttribute("src"));
+        Assert.True(File.Exists(Path.Combine(SiteFiles.WebRoot, "img/vesperwing/vesperwing-title.webp")));
+        Assert.Contains("alpha", cut.Find(".status").TextContent, StringComparison.Ordinal);
+        // Steam, Android and iOS: dashed placeholders, none of them a link yet.
+        Assert.Equal(["Steam", "Android", "iOS"], cut.FindAll("#download ~ .platform .store-name").Select(s => s.TextContent));
+        Assert.Empty(cut.FindAll("#download ~ .platform a"));
+    }
+
+    [Theory]
+    [InlineData(Lang.Pt)]
+    [InlineData(Lang.En)]
+    public void SwanRace_DownloadSection_LinksTheLatestRelease(Lang lang)
+    {
+        var cut = Render<SwanRace>(p => p.AddCascadingValue(lang));
 
         Assert.NotNull(cut.Find("#download"));
         Assert.Contains("1.2.1", cut.Find("#desktop h4").TextContent, StringComparison.Ordinal);

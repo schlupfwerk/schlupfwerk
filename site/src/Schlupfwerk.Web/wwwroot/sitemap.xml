@@ -32,6 +32,26 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://schlupfwerk.com/en/games" />
   </url>
   <url>
+    <loc>https://schlupfwerk.com/pt/jogos/swan-race</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://schlupfwerk.com/pt/jogos/swan-race" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://schlupfwerk.com/en/games/swan-race" />
+  </url>
+  <url>
+    <loc>https://schlupfwerk.com/en/games/swan-race</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://schlupfwerk.com/pt/jogos/swan-race" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://schlupfwerk.com/en/games/swan-race" />
+  </url>
+  <url>
+    <loc>https://schlupfwerk.com/pt/jogos/vesperwing</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://schlupfwerk.com/pt/jogos/vesperwing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://schlupfwerk.com/en/games/vesperwing" />
+  </url>
+  <url>
+    <loc>https://schlupfwerk.com/en/games/vesperwing</loc>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://schlupfwerk.com/pt/jogos/vesperwing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://schlupfwerk.com/en/games/vesperwing" />
+  </url>
+  <url>
     <loc>https://schlupfwerk.com/pt/cafe</loc>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://schlupfwerk.com/pt/cafe" />
     <xhtml:link rel="alternate" hreflang="en" href="https://schlupfwerk.com/en/cafe" />
